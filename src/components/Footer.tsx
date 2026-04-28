@@ -3,7 +3,7 @@ export default function Footer() {
 
   return (
     <div className="flex flex-col items-center">
-      Click on the pokemon names to go to their corresponding pokedex page
+      
     </div>
   )
 }
