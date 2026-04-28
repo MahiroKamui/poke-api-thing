@@ -12,7 +12,7 @@ function App() {
   const [pokemonList, setPokemonList] = useState<Pokemon[]>([])
   useEffect(() => {
     async function getData() {
-      const data = await fetch('https://pokeapi.co/api/v2/pokemon?limit=15')
+      const data = await fetch('https://pokeapi.co/api/v2/pokemon?limit=200')
       const response = await data.json()
       setPokemonList(response.results)
     }
